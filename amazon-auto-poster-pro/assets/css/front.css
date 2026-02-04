@@ -1,0 +1,50 @@
+.aapp-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:16px;
+  margin:16px 0;
+}
+.aapp-card{
+  border:1px solid #e5e7eb;
+  border-radius:16px;
+  overflow:hidden;
+  background:#fff;
+  box-shadow:0 6px 18px rgba(0,0,0,.06);
+}
+.aapp-card-media img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+.aapp-card-body{
+  padding:14px;
+}
+.aapp-card-title{
+  margin:0 0 10px 0;
+  font-size:16px;
+  line-height:1.3;
+}
+.aapp-card-title a{ text-decoration:none; }
+.aapp-card-meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  font-size:13px;
+  color:#374151;
+  margin-bottom:10px;
+}
+.amazon-buy-button{
+  display:inline-block;
+  background:#0b63f6;
+  color:#fff !important;
+  padding:10px 14px;
+  border-radius:999px;
+  text-decoration:none !important;
+  font-weight:600;
+  transition:transform .12s ease, opacity .12s ease;
+}
+.amazon-buy-button:hover{
+  opacity:.92;
+  transform:translateY(-1px);
+}
+.aapp-empty{ padding:12px; border:1px dashed #d1d5db; border-radius:12px; }
